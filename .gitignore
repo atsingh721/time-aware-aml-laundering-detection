@@ -1,0 +1,28 @@
+# Private competition data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Locally trained / downloaded model files and data reports
+models/*
+!models/.gitkeep
+outputs/metrics/*
+outputs/figures/*
+outputs/reports/*
+outputs/deployment_preview.parquet
+deployment_bundle.zip
+!outputs/metrics/.gitkeep
+!outputs/figures/.gitkeep
+!outputs/reports/.gitkeep
+
+# Python and tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.streamlit/secrets.toml
